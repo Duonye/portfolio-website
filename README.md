@@ -36,10 +36,10 @@ The build script runs TypeScript project builds before Vite. Project entries liv
 
 No test script was found. Build and lint are the existing checks. Manually verify navigation, project filters, contact links, responsive layout, and public asset links.
 
-## Project materials and status
+## Project provenance and status
 
-See [project provenance](docs/materials.md) for source context and known limitations. This personal project is under review; no passing build, complete rubric compliance, live deployment, or performance result is asserted by this documentation update.
+See [project provenance](docs/materials.md) for source context and known limitations. This personal project is under review; no passing build, live deployment, or performance result is asserted by this documentation update.
 
 ## Contributing and attribution
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Preserve existing author, course-support, framework, and third-party notices. No repository-wide LICENSE file was found during this review; dependency metadata alone does not establish licensing terms for all repository content.
+See [CONTRIBUTING.md](CONTRIBUTING.md). Preserve existing author, framework, and third-party notices. No repository-wide LICENSE file was found during this review; dependency metadata alone does not establish licensing terms for all repository content.
