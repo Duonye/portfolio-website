@@ -2,7 +2,9 @@
 
 ## Classification
 
-This is a **personal project**, as confirmed by the owner. It is not coursework and is separate from the historical semester-2 First Portfolio Website assignment.
+Project class: **Personal**.
+
+Build ownership: **Individually built**, as confirmed by the owner. It is not coursework and is separate from the historical semester-2 First Portfolio Website assignment.
 
 ## Source and purpose
 
