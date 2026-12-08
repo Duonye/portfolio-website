@@ -1,6 +1,8 @@
 # Portfolio Website
 
-**Project type: Personal project.**
+**Project class: Personal.**
+
+**Build ownership: Individually built.**
 
 A personal React portfolio with home, about, projects, and contact pages and reusable profile/project widgets.
 
