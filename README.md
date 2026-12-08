@@ -1,8 +1,10 @@
 # Portfolio Website
 
+**Project type: Personal project.**
+
 A personal React portfolio with home, about, projects, and contact pages and reusable profile/project widgets.
 
-Personal project; no verified coursework Materials mapping.
+This website is a personal project, as confirmed by its owner. It has no coursework attribution.
 
 ## Technology and repository scope
 
@@ -34,7 +36,7 @@ No test script was found. Build and lint are the existing checks. Manually verif
 
 ## Project materials and status
 
-See [the materials reconciliation](docs/materials.md) for requirement/source mappings, provenance, and known discrepancies. This is a coursework/personal-project archive under review; no passing build, complete rubric compliance, live deployment, or performance result is asserted by this documentation update.
+See [project provenance](docs/materials.md) for source context and known limitations. This personal project is under review; no passing build, complete rubric compliance, live deployment, or performance result is asserted by this documentation update.
 
 ## Contributing and attribution
 
