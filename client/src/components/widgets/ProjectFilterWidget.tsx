@@ -24,6 +24,7 @@ const ProjectFilterWidget: React.FC<ProjectFilterWidgetProps> = ({
     { id: 'full-stack', label: 'Full Stack' },
     { id: 'frontend', label: 'Frontend' },
     { id: 'backend', label: 'Backend' },
+    { id: 'mobile', label: 'Mobile' },
   ]
 
   return (

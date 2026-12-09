@@ -1,11 +1,12 @@
-import { TrendingUp, Users, GitBranch, CheckCircle } from 'lucide-react'
+import { TrendingUp, Users, GitBranch, Code } from 'lucide-react'
+import { projects } from '../../data/projects'
 
 const ProjectStatsWidget = () => {
   const stats = [
-    { icon: <GitBranch size={18} />, value: '10+', label: 'Projects' },
-    { icon: <Users size={18} />, value: '3', label: 'Team Projects' },
-    { icon: <CheckCircle size={18} />, value: '100%', label: 'Sprints' },
-    { icon: <TrendingUp size={18} />, value: '6+', label: 'Tech Stacks' },
+    { icon: <GitBranch size={18} />, value: projects.length, label: 'Public Projects' },
+    { icon: <Users size={18} />, value: projects.filter(project => project.collaborators).length, label: 'Team Projects' },
+    { icon: <Code size={18} />, value: projects.filter(project => project.category === 'mobile').length, label: 'Mobile Projects' },
+    { icon: <TrendingUp size={18} />, value: new Set(projects.flatMap(project => project.technologies)).size, label: 'Technologies Shown' },
   ]
 
   return (
@@ -31,14 +32,6 @@ const ProjectStatsWidget = () => {
         ))}
       </div>
       
-      <div className="space-y-3">
-        <div className="h-2 rounded-full bg-gray-700">
-          <div className="h-full rounded-full bg-gradient-to-r from-cyan-500 to-blue-500" style={{ width: '80%' }}></div>
-        </div>
-        <div className="h-2 rounded-full bg-gray-700">
-          <div className="h-full rounded-full bg-gradient-to-r from-blue-500 to-purple-500" style={{ width: '90%' }}></div>
-        </div>
-      </div>
     </div>
   )
 }
