@@ -9,7 +9,7 @@ const Projects = () => {
   const [searchTerm, setSearchTerm] = useState('')
   const [selectedTech, setSelectedTech] = useState<string>('')
 
-  const techStacks = ['Angular', 'React', 'Vue.js', '.NET Core', 'Spring Boot', 'Node.js', 'MongoDB', 'AWS', 'Azure', 'Docker']
+  const techStacks = [...new Set(sampleProjects.flatMap(project => project.technologies))].sort()
 
   // Use useMemo for derived state
   const filteredProjects = useMemo(() => {
