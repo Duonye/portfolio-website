@@ -1,45 +1,23 @@
-# Portfolio Website
+# Daniel Allison's portfolio
 
-**Project class: Personal.**
+Individually built personal project. Project class: **Personal**. This website is not coursework.
 
-**Build ownership: Individually built.**
+A React, TypeScript and Vite portfolio with light editorial case studies focused on backend behavior and traceable contributions.
 
-A personal React portfolio with home, about, projects, and contact pages and reusable profile/project widgets.
+## Run locally
 
-This website is a personal project, as confirmed by its owner. It has no coursework attribution.
+From `client`, run `npm ci`, then `npm run dev`. Use `npm run build` for the production bundle and `npm run lint` for static checks. Deployable assets are written to `client/dist`. A static host must route unknown application paths to `index.html` for client-side routes.
 
-## Technology and repository scope
+## Content
 
-React 19 / TypeScript / Vite (rolldown-vite alias) / Tailwind CSS.
+- Draw Off: connection-state ordering, recovery boundaries and reviewed private CI evidence.
+- ITAssetManager: attributed contributions to the nine-person coursework team, with public source links.
+- Billing Feed Reconciler: a planned project using synthetic data, explicitly separate from completed work.
 
-The repository contains the application source.
+The Draw Off public address is pending. Set `drawOffDemoUrl` in `client/src/data/projects.ts` when ready; until then the Try the game button is disabled with an explanation. Never invent a live URL.
 
-## Setup
+The stale resume PDF and previous project widgets were retired. Add a new resume only after checking its claims and provenance. Older catalogue records in `docs/public-projects.md` are historical review context, not the current selected-work list.
 
-Install dependencies and run the client from the repository root:
+The Vercel project was removed on 10 December 2026; the connected project listing returned no matching project after deletion. This rebuild has not been published to replacement hosting.
 
-```powershell
-npm --prefix client ci
-npm --prefix client run dev
-```
-
-Use the URL printed by Vite.
-
-```powershell
-npm --prefix client run build
-npm --prefix client run lint
-```
-
-The build script runs TypeScript project builds before Vite. Project entries live in `client/src/data/projects.ts`; profile and project widgets live under `client/src/components/widgets/`.
-
-## Verification
-
-No test script was found. Build and lint are the existing checks. Manually verify navigation, project filters, contact links, responsive layout, and public asset links.
-
-## Project provenance and status
-
-See [project provenance](docs/materials.md) for source context and known limitations. This personal project is under review; no passing build, live deployment, or performance result is asserted by this documentation update.
-
-## Contributing and attribution
-
-See [CONTRIBUTING.md](CONTRIBUTING.md). Preserve existing author, framework, and third-party notices. No repository-wide LICENSE file was found during this review; dependency metadata alone does not establish licensing terms for all repository content.
+See [editorial scope and evidence](docs/portfolio-overhaul.md) before changing claims.
