@@ -13,7 +13,7 @@ export interface CaseStudy {
   evidence: { label: string; detail: string; href?: string }[]
 }
 
-export const drawOffDemoUrl: string | null = null
+export const drawOffDemoUrl: string | null = 'https://drawoff.duckdns.org/'
 
 export const caseStudies: CaseStudy[] = [
   {

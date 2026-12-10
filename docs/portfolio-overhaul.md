@@ -27,3 +27,8 @@ Billing Feed Reconciler is planned, not implemented. Intended scope: synthetic e
 TypeScript project compilation, Vite production build and full client ESLint passed. Browser access to the local preview failed in this environment; desktop/mobile visual and interactive checks remain outstanding. No replacement deployment has been made. Check navigation, narrow-screen overflow, keyboard focus, case-study links and the disabled Try the game state before release.
 
 The previous source and resume were backed up outside the repository before the overhaul. Unrelated local files were preserved. The removed PDF must not be restored without a fresh provenance review.
+
+
+## Public game address
+
+On 10 December 2026 the owner supplied https://drawoff.duckdns.org/ for the Try the game action. The URL is configured; independent availability and hosted gameplay verification are separate from this content update.

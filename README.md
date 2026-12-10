@@ -14,7 +14,7 @@ From `client`, run `npm ci`, then `npm run dev`. Use `npm run build` for the pro
 - ITAssetManager: attributed contributions to the nine-person coursework team, with public source links.
 - Billing Feed Reconciler: a planned project using synthetic data, explicitly separate from completed work.
 
-The Draw Off public address is pending. Set `drawOffDemoUrl` in `client/src/data/projects.ts` when ready; until then the Try the game button is disabled with an explanation. Never invent a live URL.
+The Try the game action links to https://drawoff.duckdns.org/, supplied by the owner on 10 December 2026. Update `drawOffDemoUrl` in `client/src/data/projects.ts` if the address changes. Supplying a URL does not establish production reliability.
 
 The stale resume PDF and previous project widgets were retired. Add a new resume only after checking its claims and provenance. Older catalogue records in `docs/public-projects.md` are historical review context, not the current selected-work list.
 
