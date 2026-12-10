@@ -28,3 +28,12 @@ See [editorial scope and evidence](docs/portfolio-overhaul.md) before changing c
 The About-page standing portrait is reserved but hidden while `portrait.src` in `client/src/data/profile.ts` is null. Supply a real image under `client/public`, set its path (for example `/daniel-standing.webp`) and update the alt text to describe that photograph. The 2:3 portrait appears beside the introduction on desktop and below it on mobile; no blank frame is rendered before a photo is supplied.
 
 Each case study can define `demo.href`, `demo.label` and an optional `demo.preview` with `src`, `alt` and `caption`. The thumbnail appears immediately before the try link. Draw Off uses an actual landing-page capture from 10 December 2026. A thumbnail is illustrative of that captured page, not an uptime indicator. Refresh it when the interface changes. Projects without a demo omit the entire demo block.
+
+
+## Deployment hold
+
+Portfolio deployment is on hold. Do not publish, provision hosting, enable automatic deployment, or promote a preview until Daniel explicitly confirms that both Draw Off and Billing Feed Reconciler are public. Then verify their public links, integrate their current case studies and project previews, and complete release checks before deploying the portfolio. A reachable URL or merged pull request alone does not lift this hold.
+
+The website photo remains deferred; keep `portrait.src` null unless Daniel supplies a photo and requests its use.
+
+Education: Fanshawe College, Computer Programming & Analysis, September 2022–December 2025 (owner-confirmed).
