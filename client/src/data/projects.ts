@@ -1,4 +1,5 @@
 export interface CaseStudy {
+  demo?: { href: string; label: string; preview?: { src: string; alt: string; caption: string } }
   slug: string
   number: string
   name: string
@@ -13,10 +14,11 @@ export interface CaseStudy {
   evidence: { label: string; detail: string; href?: string }[]
 }
 
-export const drawOffDemoUrl: string | null = 'https://drawoff.duckdns.org/'
+export const drawOffDemoUrl: string = 'https://drawoff.duckdns.org/'
 
 export const caseStudies: CaseStudy[] = [
   {
+    demo: { href: drawOffDemoUrl, label: 'Try the game', preview: { src: '/draw-off-preview.jpg', alt: 'Draw Off landing page with Create Room and Join Room controls', caption: 'Draw Off landing page / captured 10 December 2026' } },
     slug: 'draw-off', number: '01', name: 'Draw Off!', kind: 'Collective project',
     title: 'When the server is up, but the state is wrong.',
     summary: 'A real-time drawing game became a practical exercise in connection state, recovery and verification.',
@@ -47,3 +49,4 @@ export const caseStudies: CaseStudy[] = [
     ]
   }
 ]
+
