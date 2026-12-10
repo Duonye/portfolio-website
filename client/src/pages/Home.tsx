@@ -1,57 +1,14 @@
-import { motion } from 'framer-motion'
-import { ArrowRight} from 'lucide-react'
 import { Link } from 'react-router-dom'
+import CaseCard from '../components/CaseCard'
+import NextBuild from '../components/NextBuild'
+import { caseStudies } from '../data/projects'
 
-const Home = () => {
-
-  return (
-    <div>
-      {/* Hero Section */}
-      <section className="text-center mb-12">
-        <motion.div 
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-        >
-          <h2 className="font-['Anton'] text-4xl md:text-5xl mb-6">
-            Building Scalable Web Applications
-          </h2>
-          
-          <p className="text-xl mb-8 max-w-3xl mx-auto leading-relaxed">
-            Specializing in <span className="font-bold text-[#496B87]">.NET Core C#</span>, 
-            <span className="font-bold text-[#496B87]"> Angular</span>, and 
-            <span className="font-bold text-[#496B87]"> enterprise application development</span> 
-            with cloud platforms and modern frameworks.
-          </p>
-          
-          <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
-            <Link
-              to="/projects"
-            >
-              View Projects
-              <ArrowRight className="group-hover:translate-x-2 transition-transform" size={24} />
-            </Link>
-          </div>
-        </motion.div>
-      </section>
-
-      {/* CTA Section */}
-      <section className="text-center">
-        <h2 className="font-['Anton'] text-3xl mb-6">
-          Ready to Build Something Amazing?
-        </h2>
-        <p className="text-xl mb-8 max-w-2xl mx-auto">
-          Let's discuss how we can work together to create impactful digital solutions.
-        </p>
-        <Link
-          to="/contact"
-        >
-          Start a Conversation
-          <ArrowRight className="group-hover:translate-x-2 transition-transform" size={24} />
-        </Link>
-      </section>
-    </div>
-  )
+export default function Home() {
+  return <main className="shell">
+    <section className="hero"><div className="hero-main"><p className="eyebrow"><span className="small-dot" /> Backend developer / London, Ontario</p><h1>Good software<br />gets the <em>details right.</em></h1><p className="hero-intro">I’m Daniel Allison. I work on the places where data, application state and user expectations need to agree.</p><div className="hero-actions"><a className="button" href="#selected-work">Explore selected work <span aria-hidden="true">↓</span></a><Link className="text-link" to="/contact">Let’s talk ↗</Link></div></div><aside className="hero-aside"><span className="folio-label">Engineering notes / 01</span><div className="hero-note"><span className="note-index">The approach</span><p>Find the failure.<br />Explain the cause.<br /><em>Show the evidence.</em></p></div><p className="aside-caption">C# & .NET · TypeScript & Node.js<br />Data, APIs and real-time state.</p></aside></section>
+    <section id="selected-work" className="work-section"><div className="section-heading"><div><p className="eyebrow">Selected work</p><h2>Two problems.<br />A closer look.</h2></div><p>Implementation, contribution and verification—<br className="desktop-break" />with clear boundaries around each claim.</p></div><div className="case-grid">{caseStudies.map(study => <CaseCard key={study.slug} study={study} />)}</div></section>
+    <NextBuild />
+    <section className="approach-section"><p className="eyebrow">How I work</p><div className="approach-grid"><h2>Start with the problem.<br /><em>Follow through to proof.</em></h2><div><p>I connect user needs to concrete behavior, inspect the implementation, and check the result. A useful case study should make that chain easy to follow.</p><Link className="text-link" to="/about">More about my approach ↗</Link></div></div></section>
+    <section className="contact-strip"><p>Working on an integration or a tricky application issue?</p><Link to="/contact">Let’s compare notes. <span aria-hidden="true">↗</span></Link></section>
+  </main>
 }
-
-export default Home
