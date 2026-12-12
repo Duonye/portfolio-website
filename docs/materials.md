@@ -2,13 +2,13 @@
 
 ## Classification
 
-Project class: **Personal**.
+Use-case class: **Personal — professional self-presentation**.
 
-Build ownership: **Individually built**, as confirmed by the owner. It is not coursework and is separate from the historical semester-2 First Portfolio Website assignment.
+Implementation: **Individually built**, It is not coursework and is separate from the historical semester-2 First Portfolio Website assignment.
 
 ## Source and purpose
 
-The repository contains a personal React/TypeScript portfolio with home, about, project, and contact pages. Project records are maintained in `client/src/data/projects.ts`; reusable widgets are under `client/src/components/widgets/`.
+The repository contains a personal React/TypeScript portfolio with home, about, project, and contact pages. Project records are maintained in `client/src/data/projects.ts`; reusable components are under `client/src/components/`.
 
 The repository source and package manifest determine its implementation and toolchain. The School Projects spreadsheet and college Materials folders are not the provenance of this personal website.
 
