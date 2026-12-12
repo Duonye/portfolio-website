@@ -1,6 +1,6 @@
 # Daniel Allison's portfolio
 
-Individually built personal project. Project class: **Personal**. This website is not coursework.
+Individually built personal project. Use-case class: **Personal — professional self-presentation**. This website is not coursework.
 
 A React, TypeScript and Vite portfolio with light editorial case studies focused on backend behavior and traceable contributions.
 
@@ -10,11 +10,11 @@ From `client`, run `npm ci`, then `npm run dev`. Use `npm run build` for the pro
 
 ## Content
 
-- Draw Off: connection-state ordering, recovery boundaries and reviewed private CI evidence.
+- Draw Off: connection-state ordering, recovery boundaries and reviewed CI evidence.
 - ITAssetManager: attributed contributions to the nine-person coursework team, with public source links.
-- Billing Feed Reconciler: a planned project using synthetic data, explicitly separate from completed work.
+- Billing Feed Reconciler: public implementation with synthetic-data CI evidence; portfolio integration and hosted-release confirmation remain pending.
 
-The Try the game action links to https://drawoff.duckdns.org/, supplied by the owner on 10 December 2026. Update `drawOffDemoUrl` in `client/src/data/projects.ts` if the address changes. Supplying a URL does not establish production reliability.
+The Try the game action links to https://drawoff.duckdns.org/, configured on 10 December 2026. Update `drawOffDemoUrl` in `client/src/data/projects.ts` if the address changes. Supplying a URL does not establish production reliability.
 
 The stale resume PDF and previous project widgets were retired. Add a new resume only after checking its claims and provenance. Older catalogue records in `docs/public-projects.md` are historical review context, not the current selected-work list.
 
@@ -36,4 +36,4 @@ Portfolio deployment is on hold. Do not publish, provision hosting, enable autom
 
 The website photo remains deferred; keep `portrait.src` null unless Daniel supplies a photo and requests its use.
 
-Education: Fanshawe College, Computer Programming & Analysis, September 2022–December 2025 (owner-confirmed).
+Education: Fanshawe College, Computer Programming & Analysis, September 2022–December 2025.

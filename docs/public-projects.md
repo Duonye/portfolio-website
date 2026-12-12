@@ -1,48 +1,33 @@
 # Public project catalogue
 
-Reconciled 9 December 2026.
+Reconciled 12 December 2026.
 
-## Current presentation
+## Current website presentation
 
-The portfolio is an individually built Personal project. Its public catalogue
-features WanderList and DocuScanAI, the owner's individually built,
-course-assigned final projects, and specific contributions to the nine-person
-Code Innovators ITAssetManager coursework project.
+The portfolio is an individually built Personal-use-case website for professional self-presentation. Its implemented case studies cover Draw Off and specific contributions to ITAssetManager. A Billing Feed Reconciler teaser still describes planned work and needs reconciliation before the portfolio release. There is no downloadable resume or statistics-widget catalogue; those were retired in the editorial overhaul. WanderList and DocuScanAI are not current website cards.
 
-These source links and implementation descriptions do not assert a passing
-device test, successful hosted deployment, production usage or measured impact.
-ITAssetManager's shared upstream is maintained by its original team. The owner's
-[merged PR](https://github.com/Salal226/Code-Innovators-/pull/1) and
-[warranty-report change](https://github.com/Salal226/Code-Innovators-/commit/b8540065755a0d9c174da11a562e54add846f91b)
-provide contribution evidence without assigning the whole team's work to one person.
+## Classification, origin and attribution
 
-Other reviewed coursework repositories are private learning archives. Their
-cards and inaccessible code links are omitted from the public catalogue. The
-ByteMates upstream lookup returned 404 during reconciliation; this does not
-establish whether it was removed, renamed or made private.
+Classification describes the use case, separately from coursework origin, authorship, repository visibility and hosted readiness.
 
-The downloadable resume uses the corrected backend copy, removing unsupported
-metrics and successful CI/CD/deployment claims. Its private or unavailable code
-links are withheld; the coursework experience remains described. Counts in the optional statistics
-widget derive from the displayed catalogue; they do not measure lifetime work,
-skill mastery or sprint completion.
+| Project | Use-case class | Origin / implementation |
+|---|---|---|
+| Portfolio website | Personal: professional self-presentation | Independently built, not coursework |
+| Draw Off | Collective: shared multiplayer game | Attribution follows source history; Collective does not establish team size |
+| Billing Feed Reconciler | Industry: business billing/payment reconciliation | Individually built portfolio project; synthetic data; not coursework |
+| DocuScanAI | Personal: personal document scanning/management | Course-assigned, individually built final project |
+| ITAssetManager | Industry: organizational asset management | Nine-person team coursework; attribute Daniel's specific changes |
 
-## Next work
+## Source and verification boundaries
 
-1. Finish Draw Off's deployment and verify its public URL and hosted behavior.
-   The owner reports deployment in progress. The last local documentation records
-   a VPS checkpoint, not a verified release. Draw Off is classified Collective;
-   that class alone does not imply collaborators or team size. Its inspected local
-   checkout has no origin remote, so no repository URL is invented here.
-2. After that verification, add a Draw Off card with its approved description,
-   actual repository link if published, and verified demo URL. Include limitations
-   and the owner's actual contribution. Update the portfolio's resume and links
-   consistently at that point.
-3. Build two additional projects intended for public presentation. Their concepts,
-   classes, names, scope and schedules are not yet selected. Planned work is not
-   listed as an implemented project or a completed skill.
+Draw Off source is public at https://github.com/Duonye/draw-off. The configured game address is https://drawoff.duckdns.org/. Dated CI evidence and manually reported hosted checks have limited scope; neither source visibility nor a reachable page establishes general production readiness.
 
-The school spreadsheet remains a coursework record. Its current Windows paths
-and Drive Materials links are separate from this public catalogue. Retain the
-local semester folders and untracked/ignored assets. Do not overwrite a dirty
-local portfolio checkout when bringing in this change.
+Billing Feed Reconciler source is public at https://github.com/Duonye/billing-feed-reconciler. Its documentation records SQL Server and container HTTP verification; it does not claim a hosted application. These records do not lift the portfolio deployment hold.
+
+ITAssetManager contribution evidence: [Daniel's merged PR](https://github.com/Salal226/Code-Innovators-/pull/1) and [warranty-query change](https://github.com/Salal226/Code-Innovators-/commit/b8540065755a0d9c174da11a562e54add846f91b). The upstream remains a shared team project. Do not assign the entire application or unmeasured outcomes to one contributor.
+
+## Release hold
+
+Do not deploy the portfolio, provision hosting, enable automatic deployment or promote a preview until Daniel explicitly confirms both Draw Off and Billing Feed Reconciler are public. Then reconcile their case studies/previews and public links, remove the stale planned-project copy, and complete release checks. Website photography remains deferred; keep the portrait hidden.
+
+The school spreadsheet and semester Materials remain coursework records. Retain local semester folders and untracked/ignored assets; repository history does not back them up automatically.
