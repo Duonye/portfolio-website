@@ -11,5 +11,6 @@ export default function ProjectDemo({ study }: { study: CaseStudy }) {
     <a className="button" href={study.demo.href} target="_blank" rel="noreferrer">
       {study.demo.label} <span aria-hidden="true">↗</span>
     </a>
+    {study.demo.note && <p className="demo-note">{study.demo.note}</p>}
   </div>
 }
