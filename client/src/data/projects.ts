@@ -54,9 +54,9 @@ export const caseStudies: CaseStudy[] = [
       "label": "Try the demo",
       "note": "Access key required. Contact me for demo access.",
       "preview": {
-        "src": "/billing-feed-preview.jpg",
-        "alt": "Billing Feed Reconciler interface showing the access-key and CSV import fields with protected ledger and batch sections",
-        "caption": "Live access-controlled interface / captured 14 December 2026"
+        "src": "/billing-feed-dashboard.png",
+        "alt": "Billing Feed Reconciler interface showing the access-key and CSV import fields beside the payment ledger and batch history",
+        "caption": "Dashboard redesign / local preview with synthetic data"
       }
     },
     "evidence": [
@@ -110,9 +110,9 @@ export const caseStudies: CaseStudy[] = [
       "href": "https://drawoff.duckdns.org/",
       "label": "Try the game",
       "preview": {
-        "src": "/draw-off-preview.jpg",
+        "src": "/draw-off-room.png",
         "alt": "Draw Off landing page with Create Room and Join Room controls",
-        "caption": "Live landing page / captured 14 December 2026"
+        "caption": "Light theme / local room entry preview"
       }
     },
     "evidence": [
